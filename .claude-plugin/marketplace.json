@@ -1,0 +1,21 @@
+{
+  "name": "pinpoint",
+  "description": "Live in-browser editing for Claude Code: pick an element, say what should change, review Before/After, keep or revert.",
+  "owner": {
+    "name": "Rohan Vartak",
+    "email": "rohanvartak1996@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "pinpoint",
+      "source": "./",
+      "description": "Point at an element on a running web page, say what should change, and have it changed in real source — with an in-browser Before/After review.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Rohan Vartak"
+      },
+      "homepage": "https://github.com/rohanvartak96/pinpoint",
+      "license": "Apache-2.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Pinpoint runtime state (also self-ignored by the tool)
+.pinpoint/
+
+# Test artifacts
+tests/fixtures/*/.pinpoint/
+*.log
+
+# OS
+.DS_Store

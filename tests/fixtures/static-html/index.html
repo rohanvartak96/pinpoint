@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pinpoint fixture</title>
+  <style>
+    :root {
+      --ink: #16130f;
+      --paper: #f7f4ee;
+      --accent: #b4462a;
+      --measure: 34rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", Georgia, serif;
+      line-height: 1.55;
+    }
+    .wrap { max-width: var(--measure); margin: 0 auto; padding: 4rem 1.5rem; }
+    header { border-bottom: 1px solid rgba(22, 19, 15, 0.15); padding-bottom: 2rem; }
+    h1 { color: #c0392b; font-size: 2.75rem; line-height: 1.05; margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+    .tagline { margin: 0; color: rgba(22, 19, 15, 0.62); font-size: 1.0625rem; }
+    .card {
+      margin-top: 2.5rem; padding: 1.5rem;
+      background: #fff; border: 1px solid rgba(22, 19, 15, 0.1); border-radius: 4px;
+    }
+    .card h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+    .card p { margin: 0; color: rgba(22, 19, 15, 0.7); }
+    .cta {
+      display: inline-block; margin-top: 1.5rem; padding: 0.6rem 1.1rem;
+      background: var(--accent); color: #fff; text-decoration: none; border-radius: 3px;
+      font-family: system-ui, sans-serif; font-size: 0.9375rem;
+    }
+    footer { margin-top: 4rem; font-size: 0.875rem; color: rgba(22, 19, 15, 0.5); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 id="hero-title">A fixture page for pointing at things</h1>
+      <p class="tagline">Every element here exists to be picked, commented on, and rewritten.</p>
+    </header>
+
+    <section class="card" id="first-card">
+      <h2>Repeated sibling one</h2>
+      <p>Two cards with the same shape, so element-to-source resolution has something ambiguous to chew on.</p>
+    </section>
+
+    <section class="card" id="second-card">
+      <h2>Repeated sibling two</h2>
+      <p>If locate confidently picks one of these from tag and class alone, it is wrong and should have said so.</p>
+    </section>
+
+    <a class="cta" href="#nowhere">A link that must not navigate while picking</a>
+
+    <footer>
+      <p>Fixture footer. Nothing below this line.</p>
+    </footer>
+  </div>
+</body>
+</html>

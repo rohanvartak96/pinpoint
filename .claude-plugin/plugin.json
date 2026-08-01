@@ -1,0 +1,20 @@
+{
+  "name": "pinpoint",
+  "description": "Point at an element on a running web page, say what should change, and have it changed in real source — with an in-browser Before/After review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rohan Vartak",
+    "email": "rohanvartak1996@gmail.com"
+  },
+  "homepage": "https://github.com/rohanvartak96/pinpoint",
+  "repository": "https://github.com/rohanvartak96/pinpoint",
+  "license": "Apache-2.0",
+  "keywords": [
+    "frontend",
+    "live-edit",
+    "browser",
+    "design",
+    "picker",
+    "hot-reload"
+  ]
+}
