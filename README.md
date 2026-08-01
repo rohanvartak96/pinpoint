@@ -6,20 +6,11 @@ A [Claude Code](https://code.claude.com) skill. Hover to highlight, click to sel
 
 One element, one comment, one change.
 
-```
-┌─────────────────────────────────────────────┐
-│  h1#hero-title  496×92                      │  ← hover tooltip
-│  ╭───────────────────────────────────────╮  │
-│  │  Hi, I'm Rohan.                       │  │  ← click to lock
-│  ╰───────────────────────────────────────╯  │
-│  ┌───────────────────────────────────────┐  │
-│  │ make this two lines and tighter       │  │  ← say what should change
-│  │                         Cancel   Go   │  │
-│  └───────────────────────────────────────┘  │
-└─────────────────────────────────────────────┘
+<p align="center">
+  <img src="docs/demo.gif" alt="Picking a button on a page, typing &quot;change the color to red&quot;, and toggling Before/After before keeping the change" width="900">
+</p>
 
-   Applied to index.html   [ Before | After ]   Keep   Revert
-```
+<p align="center"><sub>Real session, unedited except for speed: the agent's thinking time is fast-forwarded ~9×.</sub></p>
 
 ## Install
 
